@@ -12,7 +12,7 @@ In addition, I hold an MA in Business and Economics of Asian Studies by the Open
 
 To conclude, I am official Spanish-English/English into Spanish Sworn Translator. Aslo hold a certificate in Ying Yoga that I undertook during the time I lived in Asia.
 
-Recently, I have started a carrer in teaching English as a Second Language in the Canary Islands as non-permante staff of Department of Education of the Goverment of these islands located on the Atlantic Ocean.
+Recently, I have started a carrer in teaching English as a Second Language in the Canary Islands as non-permanent staff of Department of Education of the Government of these islands located on the Atlantic Ocean.
 
 Due to my International exposure through my career, no need to mention that I like traveling. My next goal is to arrange a Trip to Taiwan to continue my Mandarin Studies.
 
